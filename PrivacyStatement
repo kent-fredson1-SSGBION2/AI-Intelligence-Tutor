@@ -1,0 +1,26 @@
+# Privacy Statement (Pernyataan Privasi)
+
+Pernyataan Privasi ini menjelaskan bagaimana AI Tutor Agent ("Layanan") memperlakukan informasi dan data yang Anda masukkan saat berinteraksi dengan sistem kami. Kami berkomitmen untuk menjaga transparansi terkait pemrosesan data dalam proyek kecerdasan buatan ini.
+
+### 1. Data yang Kami Proses (Data Transien)
+Layanan ini bekerja secara *stateless* dan transien (sementara). Data yang diproses meliputi:
+* **Teks Obrolan (Prompts):** Setiap pesan atau pertanyaan yang Anda ketikkan di dalam kotak chat akan dikirimkan ke server backend untuk diteruskan ke model AI.
+* **Konteks Percakapan:** Nilai teks tersebut dikirimkan agar Agen AI dapat memahami konteks obrolan dan memberikan jawaban yang relevan.
+
+### 2. Bagaimana Data Anda Diproses
+* **Tidak Ada Penyimpanan Permanen:** Kami **tidak menyimpan** riwayat obrolan (*chat history*) Anda ke dalam database internal kami setelah sesi chat ditutup.
+* **Infrastruktur Pihak Ketiga:** Data pesan Anda diteruskan secara aman menggunakan API ke layanan **Microsoft Azure AI Foundry / Azure Bot Service** untuk keperluan pemrosesan *Large Language Model* (LLM) secara langsung. Pemrosesan ini tunduk pada kebijakan privasi pihak Microsoft Azure selaku penyedia infrastruktur cloud.
+
+### 3. Kebijakan Data Pribadi Sensitif
+Kami sangat menghargai privasi Anda. Oleh karena itu:
+* Layanan ini **tidak mengumpulkan atau meminta** informasi identitas pribadi (seperti nama lengkap, nomor telepon, alamat email, atau lokasi geografis).
+* **Peringatan Pengguna:** Pengguna dilarang keras untuk mengetikkan atau memasukkan data pribadi sensitif, informasi finansial, password, atau data rahasia organisasi ke dalam input chat ini. Kami tidak bertanggung jawab atas kebocoran informasi akibat kelalaian input pengguna.
+
+### 4. Penggunaan Kuki (Cookies) dan Log Web
+Jika Layanan ini diakses via widget `<iframe>`, sistem dari platform hosting mungkin menggunakan kuki teknis mendasar (essential cookies) hanya untuk menjaga stabilitas koneksi jaringan (session management) antara browser Anda dan server, bukan untuk keperluan pelacakan iklan (*advertising tracking*).
+
+### 5. Hubungi Pengembang
+Jika Anda memiliki pertanyaan mengenai cara kerja pemrosesan data pada sistem AI ini, Anda dapat menghubungi pengembang melalui:
+
+---
+*Terakhir diperbarui: Mei 2026*
