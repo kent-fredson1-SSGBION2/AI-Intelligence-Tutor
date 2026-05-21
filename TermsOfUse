@@ -1,0 +1,26 @@
+# Terms of Use (Ketentuan Penggunaan)
+
+Selamat datang di AI Tutor Agent ("Layanan"). Layanan ini dikembangkan sebagai proyek portofolio akademik dan teknologi di bidang Artificial Intelligence dan Data Science. Dengan mengakses atau menggunakan Layanan ini, Anda menyatakan bahwa Anda telah membaca, memahami, dan menyetujui ketentuan di bawah ini.
+
+### 1. Deskripsi Layanan
+Layanan ini adalah agen asisten virtual bertenaga AI yang dirancang untuk membantu memberikan informasi, penjelasan materi, dan dukungan pembelajaran. Sistem ini bekerja menggunakan model bahasa besar (Large Language Model) melalui infrastruktur Microsoft Azure.
+
+### 2. Sifat Layanan dan Batasan Akurasi (Disclaimer)
+* **Berbasis Generative AI:** Anda memahami bahwa semua jawaban yang dihasilkan oleh Agen AI ini diproduksi secara otomatis oleh model kecerdasan buatan.
+* **Potensi Kekeliruan:** Walaupun sistem telah dioptimalkan dengan basis pengetahuan (knowledge base), AI tetap memiliki potensi untuk menghasilkan informasi yang kurang akurat, tidak lengkap, atau keliru (halusinasi AI).
+* **Bukan Pengganti Sumber Utama:** Informasi dari Layanan ini tidak boleh dijadikan satu-satunya acuan mutlak. Pengguna sangat disarankan untuk melakukan verifikasi ulang terhadap materi akademis atau dokumen resmi yang asli.
+
+### 3. Kebijakan Penggunaan yang Diperbolehkan
+Pengguna dilarang keras untuk:
+* Menggunakan Layanan ini untuk tindakan melanggar hukum, menyebarkan ujaran kebencian, atau konten berbau SARA.
+* Melakukan tindakan *reverse engineering*, eksploitasi celah keamanan (*vulnerability scanning*), atau mengirimkan *spam prompt* (jatuhnya *Denial of Service*) yang dapat membebani kuota API sistem.
+* Mengunggah data atau memberikan input yang mengandung informasi rahasia, data pribadi sensitif, atau kekayaan intelektual milik pihak lain tanpa izin.
+
+### 4. Pembatasan Tanggung Jawab
+Pengembang sistem tidak bertanggung jawab atas segala kerugian, kesalahan interpretasi, atau dampak akademis/profesional yang timbul akibat ketergantungan penuh terhadap informasi yang dihasilkan oleh Layanan ini. Penggunaan Layanan ini sepenuhnya merupakan risiko dan tanggung jawab mandiri dari pengguna.
+
+### 5. Perubahan Ketentuan
+Ketentuan Penggunaan ini dapat diperbarui sewaktu-waktu oleh pengembang seiring dengan pembaruan versi agen (Agent Version updates) dan pengembangan fitur aplikasi di masa mendatang.
+
+---
+*Terakhir diperbarui: Mei 2026
